@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+P1/input.txt
+P1/tokens.txt
+P1/symbol_table.txt
+P1/lexical_errors.txt
+P2/input.txt
+P2/parse_tree.txt
+P2/syntax_errors.txt
